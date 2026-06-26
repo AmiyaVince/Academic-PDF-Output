@@ -1,0 +1,57 @@
+\documentclass[12pt,a4paper,fontset=mac]{ctexart}
+
+% 页面设置
+\usepackage[top=2.5cm,bottom=2.5cm,left=2.2cm,right=2.2cm]{geometry}
+
+% 数学公式
+\usepackage{amsmath,amssymb}
+
+% 图片
+\usepackage{graphicx}
+\usepackage{float}
+% Pandoc 辅助命令
+\providecommand{\pandocbounded}[1]{\begin{center}#1\end{center}}
+\providecommand{\tightlist}{}
+% 图片默认最大宽度 + 居中
+\setkeys{Gin}{width=0.85\linewidth,keepaspectratio}
+\let\oldincludegraphics\includegraphics
+\renewcommand{\includegraphics}[2][]{\begin{center}\oldincludegraphics[#1]{#2}\end{center}}
+
+% 表格
+\usepackage{array,booktabs}
+
+% 超链接
+\usepackage[colorlinks=true,linkcolor=blue,urlcolor=blue]{hyperref}
+
+% 页眉页脚
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textit{电工学（第8版）习题集}}
+\fancyhead[R]{\small\thepage}
+\renewcommand{\headrulewidth}{0.5pt}
+
+% 段落
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt plus 2pt}
+
+% 标题
+\title{\Huge\textbf{$title$}\\[4pt] \Large 习题集}
+\author{哈尔滨工业大学电工学教研室 编\\[2pt]
+秦曾煌 原主编 · 姜三勇 修订主编\\[2pt]
+高等教育出版社 · 第8版}
+\date{}
+
+\begin{document}
+
+% 封面
+\maketitle
+\thispagestyle{empty}
+
+% 目录
+\tableofcontents
+\newpage
+
+$body$
+
+\end{document}
